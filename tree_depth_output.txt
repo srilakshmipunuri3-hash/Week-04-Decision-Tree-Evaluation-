@@ -1,0 +1,5 @@
+Depth | Mean train macro-F1 | Mean validation macro-F1 | Validation SD
+1 0.522 0.503 0.026
+2 0.94 0.9 0.044
+4 1.0 0.92 0.048
+None 1.0 0.92 0.048

@@ -1,0 +1,4 @@
+Python version: 3.13
+scikit-learn: 1.8.0
+NumPy: 2.3.5
+Data: built-in sklearn.datasets.load_wine and load_iris; no external download.
